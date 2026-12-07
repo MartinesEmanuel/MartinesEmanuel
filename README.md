@@ -1,20 +1,17 @@
-# 👋 Emanuel Martins
+# Emanuel Martins
 
-**Back-end Developer** focused on Java | Spring Boot, and Python (Data Analyse).
+Backend developer focused on Java, Spring Boot, and PostgreSQL. I build systems where the domain rules matter as much as the API: what changes, what must be preserved, and how the system behaves when something fails.
 
----
+Computer Science at UNIFEI · Mechatronics at CEFET
 
-### 🚀 Projects & Core
-*   **AgroTech Cloud:** IoT cattle management system using RFID.
-*   **Education:** Computer Science at UNIFEI | Mechatronics from CEFET.
+## Selected projects
 
-### 💻 Stack
-![](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- **[Vitelor Agro](https://vitelor-agro-engineering-case-study.vercel.app/)** · Engineering case study for a cattle traceability platform. The backend preserves an animal’s history across custody transfers and checks who can access it. The source code is private.
+- **[ParanoiaEngine](https://github.com/MartinesEmanuel/ParanoiaEngine)** · Java static analysis for Spring Boot applications.
+- **[ATHENA](https://github.com/MartinesEmanuel/athena-jev)** · Open-source runtime control layer for coding agents, built with TypeScript and OpenCode.
+- **[Finance Control](https://github.com/MartinesEmanuel/finance-control)** · REST API for personal finance, built with Java and Spring Boot.
+
+[LinkedIn](https://www.linkedin.com/in/emanuelmartinss/)
 
 ### ⚡ Interests
 *   **Music:** Violin, Keyboard, and Guitar.
