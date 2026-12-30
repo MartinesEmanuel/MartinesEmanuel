@@ -1,4 +1,4 @@
-<img src="./assets/ai-portfolio-banner.svg" alt="Emanuel Martins — AI Developer | Machine learning, computer vision, AI agents and software engineering" width="100%" />
+<img src="./assets/emanuel-editorial-banner.jpg" alt="Emanuel Martins — Computer science, AI and software development; classical ATHENA engraving on electric blue" width="100%" />
 
 [**Portfolio**](https://emanuel-martins.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/emanuelmartinss/) · [**Contact**](https://www.linkedin.com/in/emanuelmartinss/)
 
